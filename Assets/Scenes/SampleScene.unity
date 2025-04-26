@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: 03a88ece3c8d8dc44a549fd6327b6ad3, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 579e145d6a6cd4247985ca7a6f1c9c7f, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 330585545}
   - component: {fileID: 330585544}
   - component: {fileID: 330585547}
+  - component: {fileID: 330585548}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -179,7 +180,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60
+  field of view: 60.000004
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -205,8 +206,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.11248998, y: 0.037607964, z: -0.004263095, w: -0.9929318}
-  m_LocalPosition: {x: -0.7188569, y: 10.976742, z: -12.873069}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: 16.66, z: -6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -256,6 +257,38 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!114 &330585548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72ece51f2901e7445ab60da3685d6b5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShowDebugText: 0
+  ShowCameraFrustum: 1
+  IgnoreTimeScale: 0
+  WorldUpOverride: {fileID: 0}
+  ChannelMask: -1
+  UpdateMethod: 2
+  BlendUpdateMethod: 1
+  LensModeOverride:
+    Enabled: 0
+    DefaultMode: 2
+  DefaultBlend:
+    Style: 1
+    Time: 2
+    CustomCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  CustomBlends: {fileID: 0}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -347,13 +380,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalRotation: {x: 0.42661816, y: 0.2167652, z: 0.25509953, w: 0.8401989}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 37.322, y: 47.033, z: 50.499}
 --- !u!114 &410087042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -426,6 +459,108 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1174021691 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8206077732915331702, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+  m_PrefabInstance: {fileID: 1236132126}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1174021692 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2281568419327094354, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+  m_PrefabInstance: {fileID: 1236132126}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &1174021696
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174021691}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
+  serializedVersion: 2
+  m_Radius: 0.05009912
+  m_Height: 2.0285149
+  m_Direction: 2
+  m_Center: {x: -0.78, y: 0.1, z: -0.017108917}
+--- !u!136 &1174021697
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174021691}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.05009912
+  m_Height: 2.0285149
+  m_Direction: 2
+  m_Center: {x: -0.78, y: 0.67, z: -0.017108917}
+--- !u!136 &1174021698
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174021691}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
+  serializedVersion: 2
+  m_Radius: 0.05009912
+  m_Height: 2.0285149
+  m_Direction: 2
+  m_Center: {x: -0.08, y: 0.1, z: -0.017108917}
+--- !u!136 &1174021699
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174021691}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.05009912
+  m_Height: 2.0285149
+  m_Direction: 2
+  m_Center: {x: -0.08, y: 0.67, z: -0.017108917}
 --- !u!1001 &1236132126
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -435,64 +570,320 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 410442614122293597, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 412509050491262488, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1303617798785221453, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 1373657501196483198, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: breakForce
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: 1373657501196483198, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: motorForce
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 1373657501196483198, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: maxSteerAngle
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1373657501196483198, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: moterForceMultiplier
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1555053777326328565, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
+      objectReference: {fileID: 0}
     - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2016886688002581212, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2138242663306337813, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2142813629251421150, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 2281568419327094354, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.02
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2281568419327094354, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 7.33
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 2281568419327094354, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_LocalPosition.z
@@ -527,36 +918,200 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 3056639979988931611, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4988053071628110979, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 5075437499811697007, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 7197462376382189853, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: c239758e5f7056a49a44fd8a1cd28219, type: 2}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_Mass
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_WheelDampingRate
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForceAppPointDistance
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.damper
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_SuspensionSpring.spring
-      value: 300
+      value: 800
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_ForwardFriction.m_Stiffness
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_Stiffness
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SuspensionSpring.targetPosition
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteSlip
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_ExtremumValue
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 7481272634151031920, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      propertyPath: m_SidewaysFriction.m_AsymptoteValue
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 8206077732915331702, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: m_Name
@@ -565,7 +1120,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8206077732915331702, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1174021699}
+    - targetCorrespondingSourceObject: {fileID: 8206077732915331702, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1174021698}
+    - targetCorrespondingSourceObject: {fileID: 8206077732915331702, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1174021697}
+    - targetCorrespondingSourceObject: {fileID: 8206077732915331702, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1174021696}
   m_SourcePrefab: {fileID: 100100000, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
 --- !u!1 &1457375456
 GameObject:
@@ -578,7 +1145,7 @@ GameObject:
   - component: {fileID: 1457375459}
   - component: {fileID: 1457375458}
   - component: {fileID: 1457375457}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Terrain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -656,10 +1223,161 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -500, y: 0, z: -500}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1502030503
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1502030507}
+  - component: {fileID: 1502030506}
+  - component: {fileID: 1502030510}
+  - component: {fileID: 1502030509}
+  - component: {fileID: 1502030508}
+  m_Layer: 0
+  m_Name: CM-Cam
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1502030506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502030503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Priority:
+    Enabled: 0
+    m_Value: 0
+  OutputChannel: 1
+  StandbyUpdate: 2
+  m_StreamingVersion: 20241001
+  m_LegacyPriority: 0
+  Target:
+    TrackingTarget: {fileID: 1174021692}
+    LookAtTarget: {fileID: 0}
+    CustomLookAtTarget: 0
+  Lens:
+    FieldOfView: 60.000004
+    OrthographicSize: 5
+    NearClipPlane: 0.3
+    FarClipPlane: 1000
+    Dutch: 0
+    ModeOverride: 0
+    PhysicalProperties:
+      GateFit: 2
+      SensorSize: {x: 21.946, y: 16.002}
+      LensShift: {x: 0, y: 0}
+      FocusDistance: 10
+      Iso: 200
+      ShutterSpeed: 0.005
+      Aperture: 16
+      BladeCount: 5
+      Curvature: {x: 2, y: 11}
+      BarrelClipping: 0.25
+      Anamorphism: 0
+  BlendHint: 0
+--- !u!4 &1502030507
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502030503}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: 16.66, z: -6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1502030508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502030503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2588cc5dedbb75e49a44aada63f7b939, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  AimCollisionFilter:
+    serializedVersion: 2
+    m_Bits: 1
+  IgnoreTag: 
+  AimDistance: 200
+  NoiseCancellation: 1
+--- !u!114 &1502030509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502030503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f38bda98361e1de48a4ca2bd86ea3c17, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Composition:
+    ScreenPosition: {x: 0, y: 0.15}
+    DeadZone:
+      Enabled: 1
+      Size: {x: 0.31, y: 0.41}
+    HardLimits:
+      Enabled: 0
+      Size: {x: 0.8, y: 0.8}
+      Offset: {x: 0, y: 0}
+  CenterOnActivate: 1
+  TargetOffset: {x: 0, y: -59.86, z: 0}
+  Damping: {x: 5, y: 5}
+  Lookahead:
+    Enabled: 1
+    Time: 0.5
+    Smoothing: 5
+    IgnoreY: 0
+--- !u!114 &1502030510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502030503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 625c14eee3ad46c99df7c7c891ef668a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Damping: {x: 0.1, y: 0.5, z: 0.3}
+  ShoulderOffset: {x: 0.5, y: 1.26, z: 0}
+  VerticalArmLength: 0.4
+  CameraSide: 0
+  CameraDistance: 6
+  AvoidObstacles:
+    Enabled: 1
+    CollisionFilter:
+      serializedVersion: 2
+      m_Bits: 64
+    IgnoreTag: 
+    CameraRadius: 0.2
+    DampingIntoCollision: 0
+    DampingFromCollision: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -669,3 +1387,4 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 1457375459}
   - {fileID: 1236132126}
+  - {fileID: 1502030507}

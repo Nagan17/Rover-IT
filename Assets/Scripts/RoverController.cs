@@ -5,6 +5,8 @@ using UnityEngine;
 
 public class RoverController : MonoBehaviour
 {
+    [Range(10,100)]
+    public float moterForceMultiplier;
     public float horizontalInput;
     public float verticalInput;
 
@@ -14,6 +16,7 @@ public class RoverController : MonoBehaviour
     private float currentSteerAngle;
     private float currentBreakForce;
     private bool isBraking;
+    private bool isSpeeding;
 
     [SerializeField] private float motorForce;
     [SerializeField] private float breakForce;
@@ -65,15 +68,28 @@ public class RoverController : MonoBehaviour
         horizontalInput = Input.GetAxis(HORIZONTAL);
         verticalInput = Input.GetAxis(VERTICAL);
         isBraking = Input.GetKey(KeyCode.Space);
+        isSpeeding = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
     }
 
     private void HandleMotor()
     {
-        // Apply motor torque to all front wheels
-        frontLeftWheelCollider_1.motorTorque = verticalInput * motorForce;
-        frontLeftWheelCollider_2.motorTorque = verticalInput * motorForce;
-        frontRightWheelCollider_1.motorTorque = verticalInput * motorForce;
-        frontRightWheelCollider_2.motorTorque = verticalInput * motorForce;
+        if(isSpeeding == false) 
+        {
+            // Apply motor torque to all front wheels
+            frontLeftWheelCollider_1.motorTorque = verticalInput * motorForce;
+            frontLeftWheelCollider_2.motorTorque = verticalInput * motorForce;
+            frontRightWheelCollider_1.motorTorque = verticalInput * motorForce;
+            frontRightWheelCollider_2.motorTorque = verticalInput * motorForce;
+        }
+        else
+        {
+            // Apply motor torque to all front wheels with speed multiplier
+            frontLeftWheelCollider_1.motorTorque = verticalInput * (motorForce * moterForceMultiplier);
+            frontLeftWheelCollider_2.motorTorque = verticalInput * (motorForce * moterForceMultiplier);
+            frontRightWheelCollider_1.motorTorque = verticalInput * (motorForce * moterForceMultiplier);
+            frontRightWheelCollider_2.motorTorque = verticalInput * (motorForce * moterForceMultiplier);
+        }
+        
 
         currentBreakForce = isBraking ? breakForce : 0f;
         ApplyBraking();
