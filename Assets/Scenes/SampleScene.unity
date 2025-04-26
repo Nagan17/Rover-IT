@@ -715,7 +715,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1373657501196483198, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: breakForce
-      value: 80
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1373657501196483198, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
       propertyPath: motorForce
@@ -1134,6 +1134,55 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1174021696}
   m_SourcePrefab: {fileID: 100100000, guid: 192ef598f6d68e04fb7ab4053888bcca, type: 3}
+--- !u!1 &1355229646
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1355229648}
+  - component: {fileID: 1355229647}
+  m_Layer: 0
+  m_Name: RandomPoints
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1355229647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1355229646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18684ced8cffa514e8f6e3cf4d3a5276, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _terrain: {fileID: 1457375458}
+  _startPointPrefab: {fileID: 2237908443769514122, guid: b983d85517b98f04fb514bdd63c9f72e, type: 3}
+  _endPointPrefab: {fileID: 9193485174514458337, guid: 294cec15bc2d7514a941715c706bb2d8, type: 3}
+  _checkpointPrefab: {fileID: 4920488131206372614, guid: 03bf5574864f1ed45834f1a8d2b64e8b, type: 3}
+  _maxCheckpoints: 5
+--- !u!4 &1355229648
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1355229646}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1457375456
 GameObject:
   m_ObjectHideFlags: 0
@@ -1388,3 +1437,4 @@ SceneRoots:
   - {fileID: 1457375459}
   - {fileID: 1236132126}
   - {fileID: 1502030507}
+  - {fileID: 1355229648}
