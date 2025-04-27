@@ -26509,7 +26509,7 @@ GameObject:
   - component: {fileID: 1373657501196483198}
   m_Layer: 0
   m_Name: MarsRover
-  m_TagString: Untagged
+  m_TagString: Rover
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -26592,6 +26592,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 16fc8bb8d9bd81b409d7552895e0ea16, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  moterForceMultiplier: 10
   horizontalInput: 0
   verticalInput: 0
   motorForce: 50

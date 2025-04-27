@@ -14,36 +14,18 @@ public class RandomPoints : MonoBehaviour
     Vector3 _terrainSize;
     Vector3 _terrainPosition;
     Transform _thisTransform;
-    bool _hasInstantiate;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _thisTransform = transform;
+        CheckpointData._numOfCheckpoints = _maxCheckpoints - 2;
     }
 
     // Update is called once per frame
     void Update()
     {
-        if( _hasInstantiate == false)
-        {
-            for(int i = 1; i <= _maxCheckpoints; i++)
-            {
-                if(i == 1) 
-                {
-                    Instantiate(_startPointPrefab, GetRandomPointOnTerrain(), Quaternion.identity, _thisTransform);
-                }
-                else if(i == _maxCheckpoints)
-                {
-                    Instantiate(_endPointPrefab, GetRandomPointOnTerrain(), Quaternion.identity, _thisTransform);
-                }
-                else
-                {
-                    Instantiate(_checkpointPrefab, GetRandomPointOnTerrain(), Quaternion.identity, _thisTransform);
-                }
-            }
-            
-            _hasInstantiate = true;
-        }
+
     }
 
     Vector3 GetRandomPointOnTerrain()
@@ -54,10 +36,67 @@ public class RandomPoints : MonoBehaviour
         float randomX = Random.Range(0, _terrainSize.x);
         float randomZ = Random.Range(0, _terrainSize.z);
 
-        float height = _terrain.terrainData.GetHeight((int)randomX, (int)randomZ);
+        float normalizedX = randomX / _terrainSize.x;
+        float normalizedZ = randomZ / _terrainSize.z;
 
-        Vector3 randomPoint = new Vector3(randomX + _terrainPosition.x, height, randomZ + _terrainPosition.z);
+        int heightmapWidth = _terrain.terrainData.heightmapResolution;
+        int heightmapHeight = _terrain.terrainData.heightmapResolution;
+
+        int heightmapX = Mathf.RoundToInt(normalizedX * (heightmapWidth - 1));
+        int heightmapZ = Mathf.RoundToInt(normalizedZ * (heightmapHeight - 1));
+
+        float height = _terrain.terrainData.GetHeight(heightmapX, heightmapZ);
+
+        Vector3 randomPoint = new Vector3(randomX + _terrainPosition.x, height + _terrainPosition.y, randomZ + _terrainPosition.z);
 
         return randomPoint;
+    }
+
+    public void InstaniateCheckpoints()
+    {
+        if (CheckpointData._hasInstantiate == false)
+        {
+            for (int i = 0; i < _maxCheckpoints; i++)
+            {
+                Vector3 randPoint = GetRandomPointOnTerrain();
+
+                if (i == 0)
+                {
+                    Instantiate(_startPointPrefab, randPoint, Quaternion.identity, _thisTransform);
+                }
+                else if (i == _maxCheckpoints - 1)
+                {
+                    Instantiate(_endPointPrefab, randPoint, Quaternion.identity, _thisTransform);
+                }
+                else
+                {
+                    Instantiate(_checkpointPrefab, randPoint, Quaternion.identity, _thisTransform);
+                }
+
+                CheckpointData._checkpoints.Add(randPoint);
+            }
+
+            CheckpointData._hasInstantiate = true;
+        }
+    }
+
+
+    public void ResetCheckpoints()
+    {
+        for (int i = 0; i < _maxCheckpoints; i++)
+        {
+            if (i == 0)
+            {
+                Instantiate(_startPointPrefab, CheckpointData._checkpoints[i], Quaternion.identity, _thisTransform);
+            }
+            else if (i == _maxCheckpoints - 1)
+            {
+                Instantiate(_endPointPrefab, CheckpointData._checkpoints[i], Quaternion.identity, _thisTransform);
+            }
+            else
+            {
+                Instantiate(_checkpointPrefab, CheckpointData._checkpoints[i], Quaternion.identity, _thisTransform);
+            }
+        }
     }
 }
