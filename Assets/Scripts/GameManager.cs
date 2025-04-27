@@ -4,6 +4,8 @@ public class GameManager : MonoBehaviour
 {
     [SerializeField] RandomPoints randomPointsScript;
     [SerializeField] Timer timerScript;
+    RespwanRover respwanScript;
+
 
     GameObject rover;
 
@@ -21,6 +23,11 @@ public class GameManager : MonoBehaviour
         DontDestroyOnLoad(this.gameObject);
     }
 
+    private void Start()
+    {
+        
+    }
+
     // Update is called once per frame
     void Update()
     {
@@ -30,7 +37,7 @@ public class GameManager : MonoBehaviour
         }
         else
         {
-            ResetCheckPoints();
+            
         }
     }
 
@@ -42,7 +49,7 @@ public class GameManager : MonoBehaviour
 
     public void ResetCheckPoints() 
     {
-        if (Input.GetKeyDown(KeyCode.Space) && CheckpointData._numOfCheckpointsCaptured == CheckpointData._numOfCheckpoints)
+        if(CheckpointData._numOfCheckpointsCaptured == CheckpointData._numOfCheckpoints)
         {
             GameObject player = GameObject.FindGameObjectWithTag("Player");
             Destroy(player);
@@ -50,6 +57,7 @@ public class GameManager : MonoBehaviour
 
             //Reset Timer
             timerScript.timeElpsed = 0;
+            timerScript.stopTime = false;
 
             randomPointsScript.ResetCheckpoints();
         }
@@ -63,5 +71,15 @@ public class GameManager : MonoBehaviour
     public void StopTimer()
     {
         timerScript.stopTime = true;
+    }
+
+    public void RespwanRover()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        respwanScript = player.GetComponent<RespwanRover>();
+        
+        Destroy(player);
+
+        respwanScript.RespwanRoverToLastCheckpoint();
     }
 }

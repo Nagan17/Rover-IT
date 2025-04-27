@@ -48,7 +48,7 @@ public class RespwanRover : MonoBehaviour
     }
 
 
-    void RespwanRoverToLastCheckpoint()
+    public void RespwanRoverToLastCheckpoint()
     {
         if (respwanPrefab != null)
         {
