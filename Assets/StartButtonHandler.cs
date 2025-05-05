@@ -5,7 +5,6 @@ public class StartButtonHandler : MonoBehaviour
 {
     public void LoadFirstScene()
     {
-        
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene("Moon");
     }
 }

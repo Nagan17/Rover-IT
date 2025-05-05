@@ -3,6 +3,8 @@ using UnityEngine;
 public class GameManager : MonoBehaviour
 {
     [SerializeField] RandomPoints randomPointsScript;
+    [SerializeField] PauseMenu pauseMenu;
+
     [SerializeField] Timer timerScript;
     RespwanRover respwanScript;
 
@@ -20,7 +22,7 @@ public class GameManager : MonoBehaviour
         }
 
         Instance = this;
-        DontDestroyOnLoad(this.gameObject);
+        //DontDestroyOnLoad(this.gameObject);
     }
 
     private void Start()
@@ -33,7 +35,7 @@ public class GameManager : MonoBehaviour
     {
         if(CheckpointData._hasInstantiate == false) 
         {
-            randomPointsScript.InstaniateCheckpoints();
+            //randomPointsScript.InstaniateCheckpoints();
         }
         else
         {
@@ -71,6 +73,11 @@ public class GameManager : MonoBehaviour
     public void StopTimer()
     {
         timerScript.stopTime = true;
+    }
+
+    public void Unpasue()
+    {
+        pauseMenu.isPause = false;
     }
 
     public void RespwanRover()

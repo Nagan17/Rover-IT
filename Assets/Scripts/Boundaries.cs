@@ -1,13 +1,12 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class Boundaries : MonoBehaviour
 {
-    
-    [SerializeField] float stayOutsideDuration;
+    public int stayOutsideDuration;
+    public float elspsedTime = 0;
 
-    float elspsedTime = 0;
-
-    bool playerOutside = false;
+    public bool playerOutside = false;
 
     private void Update()
     {
@@ -33,6 +32,16 @@ public class Boundaries : MonoBehaviour
         if(other.gameObject.CompareTag("Rover"))
         {
             playerOutside = true;
+            UIManager.Instance.ActivateWarning();
+        }
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Rover"))
+        {
+            playerOutside = false;
+            UIManager.Instance.DeactivateWarning();
         }
     }
 }

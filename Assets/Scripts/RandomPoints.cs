@@ -25,7 +25,7 @@ public class RandomPoints : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+        InstaniateCheckpoints();
     }
 
     Vector3 GetRandomPointOnTerrain()
@@ -54,6 +54,7 @@ public class RandomPoints : MonoBehaviour
 
     public void InstaniateCheckpoints()
     {
+        
         if (CheckpointData._hasInstantiate == false)
         {
             for (int i = 0; i < _maxCheckpoints; i++)

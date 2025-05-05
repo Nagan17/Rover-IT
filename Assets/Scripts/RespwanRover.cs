@@ -50,6 +50,9 @@ public class RespwanRover : MonoBehaviour
 
     public void RespwanRoverToLastCheckpoint()
     {
+        //
+        UIManager.Instance.DeactivateWarning();
+
         if (respwanPrefab != null)
         {
             Instantiate(respwanPrefab, CheckpointData._currentCheckpoint, Quaternion.identity);
