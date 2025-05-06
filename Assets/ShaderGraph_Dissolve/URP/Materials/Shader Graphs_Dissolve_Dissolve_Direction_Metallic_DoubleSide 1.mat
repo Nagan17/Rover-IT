@@ -74,7 +74,7 @@ Material:
     - _EdgeColorIntensity: 1
     - _EdgeWidth: 0.218
     - _Metallic: 0
-    - _NoiseScale: 60.1
+    - _NoiseScale: 62.41
     - _NormalScale: 1
     - _OcclusionStrength: 1
     - _QueueControl: 0
