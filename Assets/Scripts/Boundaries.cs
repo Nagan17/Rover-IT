@@ -25,6 +25,7 @@ public class Boundaries : MonoBehaviour
         {
             elspsedTime = 0;
         }
+
     }
 
     private void OnTriggerExit(Collider other)

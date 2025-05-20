@@ -8,17 +8,23 @@ public class UIManager : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI captureCheckpoint_Txt;
     [SerializeField] TextMeshProUGUI warningTimer_Txt;
+    [SerializeField] TextMeshProUGUI titleName_Txt;
 
     [SerializeField] GameObject warningTimer;
+    [SerializeField] GameObject respwanMessage;
+    [SerializeField] GameObject pauseMenu;
+
+    public GameObject restartMenu;
 
     [SerializeField] Boundaries boundariesScript;
 
-    public GameObject menu;
     public static UIManager Instance;
 
     private void Start()
     {
         Time.timeScale = 1.0f;
+
+        SetTitleName();
     }
     private void Awake()
     {
@@ -47,7 +53,8 @@ public class UIManager : MonoBehaviour
     {
         GameManager.Instance.ResetCheckPoints();
         GameManager.Instance.Unpasue();
-        menu.SetActive(false);
+        restartMenu.SetActive(false);
+        SetTitleName();
         Time.timeScale = 1.0f;
     }
 
@@ -66,8 +73,42 @@ public class UIManager : MonoBehaviour
         warningTimer.SetActive(false);
     }
 
+    public void ActivatePauseMenu()
+    {
+        pauseMenu.SetActive(true);
+    }
+
+    public void DeactivatePauseMenu()
+    {
+        pauseMenu.SetActive(false);
+    }
+
+    public void Resume()
+    {
+        Time.timeScale = 1.0f;
+        DeactivatePauseMenu();
+    }
+
     private void OnDestroy()
     {
         CheckpointData._hasInstantiate = false;
+    }
+
+    public void ActivateFlipedMessage()
+    {
+        respwanMessage.SetActive(true);
+    }
+
+    public void DeactivateFlipedMessage() 
+    {  
+        respwanMessage.SetActive(false);
+    }
+
+    public void SetTitleName()
+    {
+        if(PlayerDataManager.Instance.playerData.playerDatas.Count > 0 && GameManager.currentPlayerIndex < PlayerDataManager.Instance.playerData.playerDatas.Count)
+        {
+            titleName_Txt.text = "-" + PlayerDataManager.Instance.GetPlayerInfo(GameManager.currentPlayerIndex).playerName + "-";
+        }
     }
 }

@@ -3,8 +3,11 @@ using UnityEngine.SceneManagement;
 
 public class StartButtonHandler : MonoBehaviour
 {
+    [SerializeField] GameObject playerInputField;
+    [SerializeField] GameObject menu;
     public void LoadFirstScene()
     {
-        SceneManager.LoadScene("Moon");
+        menu.SetActive(false);
+        playerInputField.SetActive(true);
     }
 }

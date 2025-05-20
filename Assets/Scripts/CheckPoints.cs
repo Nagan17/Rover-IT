@@ -53,7 +53,7 @@ public class CheckPoints : MonoBehaviour
                     StartCoroutine(LerpDissolveValue(1));
                     GameManager.Instance.DisableRoverController();
 
-                    UIManager.Instance.menu.SetActive(true);
+                    UIManager.Instance.restartMenu.SetActive(true);
                 }
                 else
                 {

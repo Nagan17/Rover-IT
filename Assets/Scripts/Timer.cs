@@ -4,6 +4,10 @@ using UnityEngine;
 
 public class Timer : MonoBehaviour
 {
+    int minutes;
+    int seconds;
+    int milliseconds;
+
     public float timeElpsed;
 
     public bool stopTime = false;
@@ -16,6 +20,7 @@ public class Timer : MonoBehaviour
     void Update()
     {
         StartTimer();
+        ScoreManager.UpdateCurrentPlayerTime(minutes, seconds, milliseconds);
     }
 
     void StartTimer() 
@@ -32,11 +37,11 @@ public class Timer : MonoBehaviour
     {
         string result;
 
-        int minutes = Mathf.FloorToInt(timeElpsed / 60f);
-        int seconds = Mathf.FloorToInt(timeElpsed % 60f);
-        int milliseconds = Mathf.FloorToInt((timeElpsed * 1000f) % 1000f);
-        
-        result = string.Format("{0:00}:{1:00}:{2:00}", minutes, seconds, milliseconds);
+         minutes = Mathf.FloorToInt(timeElpsed / 60f);
+         seconds = Mathf.FloorToInt(timeElpsed % 60f);
+         milliseconds = Mathf.FloorToInt((timeElpsed * 1000f) % 1000f);
+
+        result = string.Format("{0:00}:{1:00}:{2:000}", minutes, seconds, milliseconds);
 
         return result;
     }

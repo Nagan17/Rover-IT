@@ -32,6 +32,7 @@ public class RespwanRover : MonoBehaviour
             if (timeElapsed > flippedDuration)
             {
                 isFlipped = true;
+                UIManager.Instance.ActivateFlipedMessage();
             }
 
             if (Input.GetKeyDown(KeyCode.R) && isFlipped == true)
@@ -42,6 +43,7 @@ public class RespwanRover : MonoBehaviour
         }
         else
         {
+            UIManager.Instance.DeactivateFlipedMessage();
             isFlipped = false;
             timeElapsed = 0;
         }

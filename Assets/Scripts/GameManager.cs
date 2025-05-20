@@ -8,10 +8,11 @@ public class GameManager : MonoBehaviour
     [SerializeField] Timer timerScript;
     RespwanRover respwanScript;
 
-
     GameObject rover;
 
     public static GameManager Instance;
+
+    public static int currentPlayerIndex = 0;
 
     private void Awake()
     {
@@ -61,6 +62,13 @@ public class GameManager : MonoBehaviour
             timerScript.timeElpsed = 0;
             timerScript.stopTime = false;
 
+            if((currentPlayerIndex + 1) <= PlayerDataManager.Instance.playerData.playerDatas.Count)
+            {
+                currentPlayerIndex++;
+            }
+
+            CheckpointData._numOfCheckpointsCaptured = 0;       //reset number of checked points chaptured
+
             randomPointsScript.ResetCheckpoints();
         }
     }
@@ -88,5 +96,10 @@ public class GameManager : MonoBehaviour
         Destroy(player);
 
         respwanScript.RespwanRoverToLastCheckpoint();
+    }
+
+    private void OnDestroy()
+    {
+        currentPlayerIndex = 0;
     }
 }

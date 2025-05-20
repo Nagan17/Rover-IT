@@ -13,13 +13,13 @@ public class PauseMenu : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Escape) && isPause == false)
         {
             Time.timeScale = 0;
-            UIManager.Instance.menu.SetActive(true);
+            UIManager.Instance.ActivatePauseMenu();
             isPause = true;
         }
         else if(Input.GetKeyDown(KeyCode.Escape) && isPause == true)
         {
             Time.timeScale = 1;
-            UIManager.Instance.menu.SetActive(false);
+            UIManager.Instance.DeactivatePauseMenu();
             isPause = false;
         }
     }
