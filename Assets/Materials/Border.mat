@@ -126,7 +126,7 @@ Material:
     - _Metallic: 0
     - _NoiseSpeed: 0.007
     - _OcclusionStrength: 1
-    - _OnSide: 1
+    - _OnSide: 0
     - _Parallax: 0.005
     - _QueueControl: 0
     - _QueueOffset: 0
@@ -148,7 +148,7 @@ Material:
     - _DotsColor: {r: 0.5019608, g: 0, b: 0, a: 1}
     - _DotsTiling: {r: 1250, g: 150, b: 0, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _PlayerPos: {r: 500.00003, g: 4.272622, b: -60.750366, a: 0}
+    - _PlayerPos: {r: 89.416695, g: 4.3786707, b: -500.00003, a: 0}
     - _Scale: {r: 0.05, g: 0, b: 0, a: 0}
     - _ShieldScale: {r: 5, g: 1, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
